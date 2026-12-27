@@ -12,6 +12,13 @@ Most people treat Brainf### as an unreadable joke language. Assembled Brainf### 
 | Brainf### Cell | RISC Register | Meaning |
 | -------------- | ------------- | ------- |
 | Cell 0         | R0            | Accumulator / Primary Operand (A) |
+| Cell 1         | R1            | Secondary Operand (B) |
+| Cell 2         | R2            | Destination / Result Register (RES) |
+| Cell 3         | R3            | Remainder / Auxiliary Counter (REM) |
+| Cell 4         | R4            | Scratch Buffer 1 (TMP1 — non-destructive copies) |
+| Cell 5         | R5            | Scratch Buffer 2 (TMP2 — nested loops & swaps) |
+| Cell 6         | R6            | Comparison / Condition Flag (FLAG — 0 or 1) |
+| Cell 7         | R7            | Program Counter / Main Loop State (PC / RUNNING) |
 
 <h1>Contents</h1>
 
