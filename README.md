@@ -4,4 +4,7 @@
   <p align="center">Brainfuck tutorial - but structured</p>
 </p>
 
+# Author
+Coolpushun - Oleksandr Seka
+
 
