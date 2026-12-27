@@ -7,9 +7,9 @@
 <h1>Introduction</h1>
 <h1>Contents</h1>
 <h1>License</h1>
-This project is licensed under:
-- MIT
-- CC BY-SA 4.0
+<ul>
+  <li href="https://github.com/coolpushun-official/assembled-brainfuck/blob/main/LICENSE">MIT</li>
+</ul>
 <h1>Author</h1>
 <p align="center">Oleksandr Seka (`Coolpushun`) · ORCID: 0009-0006-4993-050X</p>
 
