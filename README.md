@@ -4,14 +4,7 @@
   <p align="center">Brainfuck tutorial - but structured</p>
 </p>
 
-#Introduction
-test
-#Includes
-test
-#License
-test
-#Author
-test
+<h1>Introduction</h1>
 
 
 
