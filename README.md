@@ -62,11 +62,11 @@ Legend: (✔) Completed & Verified · (✖) In Progress / Queued
 ```
 
 <h1>License</h1>
+If you use this structured RISC Brainf### specification or any hand-written modules in your own projects, please cite this repository via the Cite this repository button (CITATION.cff) or:
 
-<ul>
-  <li><a href="https://github.com/coolpushun-official/assembled-brainf###/blob/main/LICENSE">MIT</a></li>
-</ul>
-
+```text
+Seka, O. (Coolpushun). Assembled Brainf###: Structured RISC Architecture & Tutorial. ORCID: 0009-0006-4993-050X
+```
 <h1>Author</h1>
 
 <p align="center">Oleksandr Seka (<code>Coolpushun</code>) · ORCID: 0009-0006-4993-050X</p>
