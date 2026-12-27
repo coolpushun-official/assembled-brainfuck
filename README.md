@@ -9,6 +9,7 @@ Most people treat Brainf### as an unreadable joke language. Assembled Brainf### 
 
 <h1>Virtual RISC Tape Architecture</h1>
 | Register | Brainf### cell | Meaning |
+| -------- | -------------- | ------- |
 
 <h1>Contents</h1>
 
