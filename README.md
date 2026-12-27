@@ -5,6 +5,10 @@
 </p>
 
 <h1>Introduction</h1>
+<h1>Contents</h1>
+<h1>License</h1>
+<h1>Author</h1>
+
 
 
 
