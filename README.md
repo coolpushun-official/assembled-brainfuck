@@ -3,8 +3,10 @@
   <h3 align="center">Assembled Brainfuck</h3>
   <p align="center">Brainfuck tutorial - but structured</p>
 </p>
-
+# Introduction
+# Includes
+# License
 # Author
-Coolpushun - Oleksandr Seka
+
 
 
