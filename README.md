@@ -9,10 +9,9 @@ Most people treat Brainf### as an unreadable joke language. Assembled Brainf### 
 
 <h1>Virtual RISC Tape Architecture</h1>
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Brainf### Cell | RISC Register | Meaning |
+| -------------- | ------------- | ------- |
+| Cell 0         | R0            | Accumulator / Primary Operand (A) |
 
 <h1>Contents</h1>
 
