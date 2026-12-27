@@ -21,7 +21,7 @@ Most people treat Brainf### as an unreadable joke language. Assembled Brainf### 
 | Cell 7         | R7            | Program Counter / Main Loop State (PC / RUNNING) |
 
 <h1>Contents</h1>
-
+Legend: (✔) Completed & Verified · (✖) In Progress / Queued
 ```text
 01.Registers
 ├── mov.bf (✕)
