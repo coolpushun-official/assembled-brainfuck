@@ -22,6 +22,7 @@ Most people treat Brainf### as an unreadable joke language. Assembled Brainf### 
 
 <h1>Contents</h1>
 Legend: (✔) Completed & Verified · (✖) In Progress / Queued
+
 ```text
 01.Registers
 ├── mov.bf (✕)
