@@ -8,10 +8,12 @@
 Most people treat Brainf### as an unreadable joke language. Assembled Brainf### treats the infinite Turing tape as a structured virtual RISC processor—locking fixed tape cells into dedicated hardware registers (R0–R15) so you can write clean, modular, 100% hand-written routines without losing track of the pointer.
 
 <h1>Virtual RISC Tape Architecture</h1>
+
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
+
 <h1>Contents</h1>
 
 ```text
