@@ -36,7 +36,7 @@ Legend: (✔) Completed & Verified · (✖) In Progress / Queued
 ├── mul.bf (✕)
 ├── div.bf (✕)
 ├── mod.bf (✕)
-└── sroot.bf (✕)
+└── sqrt.bf (✕)
 03.Operators
 ├── and.bf (✕)
 ├── nand.bf (✕)
