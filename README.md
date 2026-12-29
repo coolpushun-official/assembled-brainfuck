@@ -25,8 +25,8 @@ Legend: (✔) Completed & Verified · (✖) In Progress / Queued
 
 ```text
 01.Registers
-├── mov.bf (✕)
-├── copy.bf (✕)
+├── move.bf (✕)
+├── replace.bf (✕)
 ├── swap.bf (✕)
 ├── duplicate.bf (✕)
 └── clear.bf (✕)
